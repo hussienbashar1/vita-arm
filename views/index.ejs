@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>VITA ARM Medical System</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial;
+}
+
+body{
+  background: #070b14;
+  color: white;
+}
+
+/* HEADER */
+.header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:20px;
+  background: linear-gradient(90deg,#0f172a,#111827);
+  border-bottom: 1px solid #1f2937;
+}
+
+/* Brand */
+.brand h1{
+  color:#22c55e;
+}
+
+.brand small{
+  color:#94a3b8;
+}
+
+/* Patient center */
+.patient{
+  text-align:center;
+  flex:1;
+}
+
+.patient h2{
+  font-size:26px;
+  color:#38bdf8;
+  letter-spacing:1px;
+}
+
+.patient p{
+  font-size:12px;
+  color:#94a3b8;
+}
+
+/* Live */
+.live{
+  color:#22c55e;
+  font-weight:bold;
+}
+
+/* MAIN */
+.container{
+  display:grid;
+  grid-template-columns: 2fr 1fr;
+  gap:15px;
+  padding:20px;
+}
+
+/* CARDS */
+.card{
+  background:#0f172a;
+  padding:15px;
+  border-radius:15px;
+  margin-bottom:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.title{
+  color:#38bdf8;
+  margin-bottom:10px;
+}
+
+/* Vitals */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+}
+
+.value{
+  font-size:22px;
+  font-weight:bold;
+  margin-top:5px;
+}
+
+/* Diagnosis */
+.diagnosis{
+  background:#111827;
+  padding:15px;
+  border-radius:15px;
+}
+
+/* History */
+.history li{
+  margin:8px 0;
+  color:#cbd5e1;
+}
+
+/* Smart arm image */
+.arm{
+  width:80px;
+  height:80px;
+  border-radius:12px;
+  object-fit:cover;
+  border:2px solid #22c55e;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+
+  <!-- BRAND -->
+  <div class="brand">
+    <h1>VITA ARM</h1>
+    <small>by uVision Team</small>
+  </div>
+
+  <!-- PATIENT -->
+  <div class="patient">
+    <h2>AHMED ALI</h2>
+    <p>Medical Monitoring Dashboard</p>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="live">
+    LIVE 🟢
+  </div>
+
+</div>
+
+<!-- MAIN -->
+<div class="container">
+
+  <!-- LEFT -->
+  <div>
+
+    <!-- IMAGE + VITALS -->
+    <div class="card">
+
+      <div style="display:flex; align-items:center; gap:15px; margin-bottom:15px;">
+        <img class="arm" src="https://images.unsplash.com/photo-1581093588401-12f1d1c0b2a1?auto=format&fit=crop&w=200&q=60">
+        <div>
+          <div class="title">Smart Arm System</div>
+          <div style="color:#94a3b8; font-size:13px;">
+            AI-powered monitoring device connected to patient vitals
+          </div>
+        </div>
+      </div>
+
+      <div class="grid">
+
+        <div>
+          Heart Rate
+          <div class="value">82 BPM</div>
+        </div>
+
+        <div>
+          Blood Pressure
+          <div class="value">120/80</div>
+        </div>
+
+        <div>
+          Oxygen
+          <div class="value">98%</div>
+        </div>
+
+        <div>
+          Temperature
+          <div class="value">36.8°C</div>
+        </div>
+
+        <div>
+          Glucose
+          <div class="value">95 mg/dL</div>
+        </div>
+
+        <div>
+          Respiration
+          <div class="value">16/min</div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- DIAGNOSIS -->
+    <div class="diagnosis">
+      <div class="title">Diagnosis</div>
+      Patient is stable. No critical condition detected. All vitals are within normal range.
+    </div>
+
+  </div>
+
+  <!-- RIGHT -->
+  <div>
+
+    <!-- HISTORY -->
+    <div class="card">
+      <div class="title">Patient History</div>
+
+      <ul class="history">
+        <li>2026-05-10 → Routine check-up</li>
+        <li>2026-04-28 → Fever treated</li>
+        <li>2026-03-15 → Blood test normal</li>
+        <li>2026-02-01 → First admission</li>
+      </ul>
+    </div>
+
+    <!-- STATUS -->
+    <div class="card">
+      <div class="title">System Status</div>
+      Stable System 🟢
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
